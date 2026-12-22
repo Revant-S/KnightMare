@@ -95,8 +95,8 @@ A Stockfish comparison tool is included in `tests/` — it pipes commands to a l
 - [x] Castle rights correctly updated on king/rook moves
 - [x] Mailbox for O(1) piece lookup
 - [x] Stack-allocated MoveList (no heap allocation in move gen)
-- [ ] Minimax with alpha-beta pruning
-- [ ] Simple evaluation (piece values)
-- [ ] Make it play a legal game
-- [ ] Move ordering
-- [ ] Transposition table
+- [x] Minimax with alpha-beta pruning
+- [x] Simple evaluation (piece values)
+- [x] Make it play a legal game
+- [x] Move ordering
+- [x] Transposition table
